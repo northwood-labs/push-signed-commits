@@ -21,6 +21,9 @@ concurrency:
   cancel-in-progress: true
 # @config-manager:end workflow-concurrency
 
+permissions:
+  contents: read
+
 jobs:
   update_on_push_job:
     # @config-manager:start update-on-push-job
